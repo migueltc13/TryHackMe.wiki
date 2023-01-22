@@ -25,11 +25,11 @@ More on how to contribute to open source projects [here](https://docs.github.com
 
 **Let's say we wanted to add the following room: [RustScan](https://tryhackme.com/room/rustscan)**
 
-### 1. Requirements:
+**1. Requirements:**
 - [x] Free room
 - [x] New room (no other references at README.md)
 
-### 2. Now choose a category for the room you want to add from the following:
+**2. Now choose a category for the room you want to add from the following:**
 - [ ] Level 1 - Intro + Introductory CTFs
 - [x] Level 2 - Tooling + More introductory CTFs
 - [ ] Level 3 - Crypto & Hashes with CTF practice
@@ -43,7 +43,7 @@ More on how to contribute to open source projects [here](https://docs.github.com
 
 **Hint:** Leave a comment [here](https://github.com/migueltc13/TryHackMe/issues/1) if you are not sure which category to choose.
 
-### 3. Do the steps mentioned above in [Contribute](#contribute)
+**3. Do the steps mentioned above in [Contribute](#contribute)**
 
 ```
 ## Level 2 - Tooling
