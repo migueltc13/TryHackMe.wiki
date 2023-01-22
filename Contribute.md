@@ -6,14 +6,14 @@ We're looking for new contributors for this project. Simple stuff, perfect for n
 
 Currently, this repository contains a [TryHackMe](https://tryhackme.com) free learning path located in the [README.md](https://github.com/migueltc13/TryHackMe/blob/main/README.md) file.
 
-Once you find new free rooms you can submit them by adding a line like this to README.md:
+Once you find new free rooms you can submit them by adding a line like this to the README.md:
 
 `- [ ] [ROOM_NAME](https://tryhackme.com/room/ROOM_NAME)`
 
 Then you can create a new <span title="Pull request"><ins>pr</ins></span> including the updates.
 
 <details>
-<summary><b>Click here for an example</b></summary>
+<summary><b>Click here for example</b></summary>
 
 ## Example
 
@@ -37,7 +37,7 @@ Then you can create a new <span title="Pull request"><ins>pr</ins></span> includ
 
 **Hint:** Leave a comment [here](https://github.com/migueltc13/TryHackMe/issues/1) if you are not sure which category to choose.
 
-**3. Do the steps mentioned above in [How to contribute](#contribute)**
+**3. Do the steps mentioned above in: [How to contribute](#contribute)**
 
 ```
 ## Level 2 - Tooling
@@ -47,4 +47,4 @@ Then you can create a new <span title="Pull request"><ins>pr</ins></span> includ
 
 </details>
 
-More on how to contribute to open source projects [here](https://docs.github.com/get-started/quickstart/contributing-to-projects)
+More on how to contribute to open source projects [here](https://docs.github.com/get-started/quickstart/contributing-to-projects).
