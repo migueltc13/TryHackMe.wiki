@@ -2,7 +2,7 @@
 
 We're looking for new contributors for this project. Simple stuff, perfect for newcomers!
 
-<h2 id="contribute">Contribute</h2>
+<h2 id="contribute">How to contribute</h2>
 
 Currently, this repository contains a [TryHackMe](https://tryhackme.com) free learning path located in the [README.md](../blob/main/README.md) file.
 
@@ -43,7 +43,7 @@ More on how to contribute to open source projects [here](https://docs.github.com
 
 **Hint:** Leave a comment [here](https://github.com/migueltc13/TryHackMe/issues/1) if you are not sure which category to choose.
 
-**3. Do the steps mentioned above in [Contribute](#contribute)**
+**3. Do the steps mentioned above in [How to contribute](#contribute)**
 
 ```
 ## Level 2 - Tooling
